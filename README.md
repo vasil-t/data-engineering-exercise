@@ -1,4 +1,4 @@
-# Lufthansa Data Engineering Exercise - Version 1 Documentation
+# DE Exercise - Version 1 Documentation
 
 ## Environment Setup
 
